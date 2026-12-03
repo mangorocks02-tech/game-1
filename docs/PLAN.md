@@ -31,8 +31,8 @@ adds `1 + survivors rescued + beds` to the Day count.
 1. **Live test.** Published 2026-12-04 as "wah" (place 83038910816753). Lobby and game share this one place, so
    `Config.Party` place ids can stay 0 ("this place"). Test lobby → game → lobby teleports and the best-Day save in a
    live server (teleports don't work in Studio).
-2. ~~**Back up the code.**~~ Done 2026-12-04: scripts are in `src/`, synced with Rojo, tracked in git. Still to do: add a
-   GitHub remote for an off-machine backup.
+2. ~~**Back up the code.**~~ Done 2026-12-04: scripts are in `src/`, synced with Rojo, tracked in git, backed up to
+   GitHub (mangorocks02-tech/game-1).
 3. **More main monsters.** `Config.Monsters` has only Moder, so the rotation every `MonsterRotationNights` does nothing yet.
 4. **Replace placeholder art.** Monsters are block-with-head bodies; the campfire is a plain part. Models for monsters,
    cultists, survivors, campfire and stations.
