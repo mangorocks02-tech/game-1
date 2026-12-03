@@ -1,0 +1,18 @@
+# Place files: the published place on Roblox is the source for the map and Studio-only objects (e.g. the Axe tool)
+*.rbxl
+*.rbxlx
+*.rbxl.lock
+*.rbxlx.lock
+
+# Rojo build output
+build/
+sourcemap.json
+
+# Obsidian / editors
+.obsidian/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Claude Code local settings
+.claude/settings.local.json
